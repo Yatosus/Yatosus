@@ -9,10 +9,10 @@ Se coloco uma meta não paro até terminar ela
 Minha principal tech stack é Python. Ferramenta favorita que uso é o Pycharm
 
 Fun facts:
-    Tenho 2 gatas;
-    Falo Ingles;
-    Aprendendo Italiano;
-    Hobbis: Ler, Jogar e aprender algo novo
+Tenho 2 gatas;
+Falo Ingles;
+Aprendendo Italiano;
+Hobbis: Ler, Jogar e aprender algo novo
 
 <!--
 **Yatosus/Yatosus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
